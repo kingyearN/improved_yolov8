@@ -1,0 +1,51 @@
+# VOC 2007+2012数据集配置
+# path: ./data/VOCdevkit/YOLOFormat  # 数据集根路径
+# train: ./images/train              # 训练集图片路径
+# val: ./images/val                  # 验证集图片路径
+# test: ./images/test                # 测试集图片路径
+path: D:/PyProjecrs/improved_yolov8/data/VOCdevkit/YOLOFormat
+train: D:/PyProjecrs/improved_yolov8/data/VOCdevkit/YOLOFormat/images/train
+val: D:/PyProjecrs/improved_yolov8/data/VOCdevkit/YOLOFormat/images/val
+test: D:/PyProjecrs/improved_yolov8/data/VOCdevkit/YOLOFormat/images/test
+
+# VOC20类别
+names:
+  0: aeroplane
+  1: bicycle
+  2: bird
+  3: boat
+  4: bottle
+  5: bus
+  6: car
+  7: cat
+  8: chair
+  9: cow
+  10: diningtable
+  11: dog
+  12: horse
+  13: motorbike
+  14: person
+  15: pottedplant
+  16: sheep
+  17: sofa
+  18: train
+  19: tvmonitor
+
+# 训练参数（Win低配适配）
+# epochs: 10
+# batch: 2
+# imgsz: 640
+# lr0: 0.01
+# momentum: 0.937
+# weight_decay: 0.0005
+# patience: 50
+# device: cpu
+
+# GPU加速数据增强
+augment: True
+mosaic: 1.0  # GPU批量增强效率更高
+mixup: 0.1
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+fliplr: 0.5
